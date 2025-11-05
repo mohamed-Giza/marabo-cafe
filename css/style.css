@@ -1,0 +1,125 @@
+body {
+         font-family: 'Georgia', serif;
+         background-color: #e1ad01;
+         color: rgb(0,0,0);
+         padding: 50px;
+         text-align: center;
+       }
+      h2 {
+        
+         font-size: 40px;
+         font-family: "berkshire swash,handwriting";
+         font-weight: 400;
+         height: auto;
+         color: rgb(0,0,0);
+         display: inline;
+         font-style: normal;
+         text-align: left;
+         line-height: 1.3em;
+         overflow-wrap: break-word;
+         font-weight: 100;
+         width:  auto;
+         overflow-wrap: break-word;
+         text-size-adjust: 100%;
+         
+         -webkit-font-smoothing :antialiased;
+       }
+       h2:hover{
+        color: red;
+       }
+       h3 {
+        
+        color: rgb(0,0,0);
+       
+        font-family: ralewy, sans-serif;
+        font-size: 24px;
+        font-weight: 600;
+        height: auto;
+        line-height: 31,2px;
+        overflow-wrap: break-word;
+        text-align: left;
+        text-size-adjust: 100%;
+        width: auto;
+        -webkit-font-smoothing :antialiased;
+       }
+       p {
+         border-bottom-color: rgb(49,51,56);
+         border-image-repeat: stretch;
+         border-left-color: rgb(49,51,56);
+         border-left-style: none;
+         box-sizing: border-box;
+         color: rgb(1, 4, 12);
+         display: block;
+         font-family: ralewy,sans-serif;
+         font-weight: 400;
+         height: 234px;
+         line-height: 23.256px;
+         outline-color: rgb (49,51,56);
+         outline-style: none;
+         outline-width: 0px;
+         overflow-wrap: break-word;
+         text-align: left;
+         text-size-adjust: 100%;
+         unicode-bidi: baseline;
+         width: 356px;
+         -webkit-font-smoothing:antialiased;
+       }
+       p::first-letter
+       { font-size: x-large;
+
+       }
+       img {
+        width: 356px;
+        height: 471.094 px;
+        display: flex;
+        position: relative;
+        line-height: 23.256px;
+        font-style: normal;
+        font-family:  sans-serif;
+        background-size: cover;
+        border-left: 0px;
+        border-bottom-left-radius: 0px;
+        text-align: left;
+        
+       }
+       div {
+        border-left-style: none;
+        border-left: 0px;
+        border-bottom-left-radius: 0px;
+        text-align: left;
+       }
+       a {
+        background-color: rgb(255, 119, 15);
+        border-bottom-color: rgb(255, 119, 15);
+        border-top-color: rgb(255, 119, 15);
+        box-sizing: border-box;
+        -webkit-text-fill-color: rgb(255, 255, 255 );
+        line-height: 13.68px;
+        font-size: 13,68px;
+        text-align: center;
+        text-size-adjust: 100%;
+        font-weight: 400;
+        
+        height: 45.6875px;
+        transition-duration:  0.3s;
+        
+        border-bottom-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+        border-bottom-style: solid;
+        border-bottom-width: 0px;
+        border-left-width: 0px;
+        border-left-color: rgb(255, 119, 15) ;
+        border-right-color: rgb(255, 119, 15);
+        padding: 16px 40px;
+        text-decoration-color: rgb(255, 255, 255 );
+        column-gap: 15px;
+        cursor: pointer;
+        width: 201.484px;
+        row-gap: 15px;
+        font: 13.68px raleway,sans-serif;
+        display: inline-block;
+       }
+       a:hover {
+        background-color: brown;
+       }
+       
